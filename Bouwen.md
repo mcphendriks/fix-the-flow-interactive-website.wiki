@@ -3,7 +3,7 @@ Tijdens de development-lifecycle heb ik HTML, CSS, en JS toegepast in de bouwcyc
 
 HTML Structuur (FILTER MENU) : 
 De 'asdie'element wordt gebruikt om een ​​filternavigatie te maken.
-Er is ook een lijst (ul) met een, Elk lijstitem bevat een invoerelement met een typeattribuut ingesteld op "checkbox". De invoerelementen hebben respectievelijk de klasse "easy-checkbox" en "hard-checkbox". Deze klasse worden gebruikt om met javascript the checkbox te selecteren.
+Er is ook een lijst (ul) Elk lijstitem bevat een invoerelement met een typeattribuut ingesteld op "checkbox". De invoerelementen hebben respectievelijk de klasse "easy-checkbox" en "hard-checkbox". Deze klasse worden gebruikt om met javascript the checkbox te selecteren.
 
 ```<!-- Aside menu select checkbox -->
       <aside class="filter-nav">
