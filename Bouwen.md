@@ -1,8 +1,10 @@
-Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met Javascript gedaan en hoe? Misschien heb je een framwork of library gebruikt? 
-
+Tijdens de development-lifecycle heb ik HTML, CSS, en JS toegepast in de bouwcycle van de webtechnologie.
 
 
 HTML Structuur (FILTER MENU) : 
+De 'asdie'element wordt gebruikt om een ​​filternavigatie te maken.
+Er is ook een lijst (ul) met een, Elk lijstitem bevat een invoerelement met een typeattribuut ingesteld op "checkbox". De invoerelementen hebben respectievelijk de klasse "easy-checkbox" en "hard-checkbox". Deze klasse worden gebruikt om met javascript the checkbox te selecteren.
+
 ```<!-- Aside menu select checkbox -->
       <aside class="filter-nav">
         <h1>Filter:</h1>
@@ -30,7 +32,7 @@ HTML Structuur (FILTER MENU) :
       </aside>
 ```
 
-HTML STRUCTUUR (FOR PLANT CARD)
+HTML STRUCTUUR ( PLANT CARD)
 ```
 <div class="card-plant easy">
         <img
@@ -51,6 +53,9 @@ HTML STRUCTUUR (FOR PLANT CARD)
       </div>
 ```
 CSS: (Responsible for the display js checkbox selector click function)
+Als een element de klasse "card-plant" heeft, wordt de weergave waarde van 'block als een blok op de pagina weergegeven. Als er meerdere elementen hebt met de class "card-plant", ze elk achter elkaar op hun eigen regel worden weergegeven.
+
+De weergave waarde van "none" betekent dat het element niet op de pagina wordt weergegeven en geen ruimte inneemt.
 ```
 .card-plant. {
   display: block;
@@ -66,6 +71,7 @@ CSS: (Responsible for the display js checkbox selector click function)
 ```
 
 CSS: (Custom Property)
+De CSS-variabelen (custom property) weergegeven met behulp van de :root pseudo-class.
 ```
 :root {
   --primary-clr: #4e7141;
@@ -82,6 +88,9 @@ CSS: (Custom Property)
 }
 ```
 JS: (Dropdown click button)
+Deze code selecteert een element met de klasse "select-btn" en wijst het toe aan de variabele selectBtn, en het selecteert een groep elementen met de klasse "item" en wijst deze toe aan de variabele items.
+
+Vervolgens wordt een gebeurtenislistener toegevoegd aan het selectBtn-element dat luistert naar een "klik"-gebeurtenis. Wanneer de gebeurtenis "klik" plaatsvindt, wordt de callback-functie uitgevoerd. Deze callback-functie schakelt de "open" klasse op het selectBtn-element.
 ```
 // Responsible for selecting an element from a document by using a CSS selector (Dropdown)
 
@@ -98,7 +107,9 @@ selectBtn.addEventListener("click", () => {
 ```
 JS: (Multi select checkboxes, to select plants ons care difficulty)
 ```
-// Responsible for the multi-select checkboxes, to select plants on care difficulty
+Deze code selecteert een groep elementen met de klasse "card-plant" en wijst ze toe aan de variabele plantsCards. Het is ook het selecteren van elementen met de klassen "easy-checkbox" en "hard-checkbox" en deze toewijzen aan respectievelijk de variabelen easyCheckbox en hardCheckbox.
+
+Vervolgens wordt een gebeurtenislistener toegevoegd aan het easyCheckbox-element dat luistert naar een "klik"-gebeurtenis. Wanneer de gebeurtenis "klik" plaatsvindt, wordt de callback-functie uitgevoerd. Deze callback-functie doorloopt elk element in de plantsCards-knooppuntenlijst en controleert of het de klasse "easy" heeft. Als dit het geval is, schakelt het de "actieve" klasse op dat element in.
 
 // Responsible to select all elements with the class "card-plant"
 var plantsCards = document.querySelectorAll(".card-plant") 
