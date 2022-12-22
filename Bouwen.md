@@ -1,3 +1,7 @@
+Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met Javascript gedaan en hoe? Misschien heb je een framwork of library gebruikt? 
+
+
+
 HTML Structuur (FILTER MENU) : 
 ```<!-- Aside menu select checkbox -->
       <aside class="filter-nav">
@@ -58,6 +62,23 @@ CSS: (Responsible for the display js checkbox selector click function)
 
 .hard.active {
   display: none;
+}
+```
+
+CSS: (Custom Property)
+```
+:root {
+  --primary-clr: #4e7141;
+  --secondary-clr: #333467;
+  --tertiary-clr: #f26f21;
+  --white-clr: #fff;
+  --radius-value: 5px;
+  --text-color: #000;
+  --font-name: arial, helvetica, sans-serif;
+  --line-height: 1.5rem;
+  --font-weight: 500;
+  --background-code-clr: #ffffff;
+  --box-shadow: 0 2px 2px -2px rgba(0, 0, 0, 0.2);
 }
 ```
 JS: (Dropdown click button)
