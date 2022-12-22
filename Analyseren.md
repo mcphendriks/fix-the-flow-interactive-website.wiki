@@ -6,6 +6,7 @@ Tijdens de analysefase heb ik gebruikt van een noteboekje, hierin heb ik alle le
 ### Materiaal: 
 - [How User Scenarios  Help to Improve Your UX](http://blog.usabilla.com/how-user-scenarios-help-to-improve-your-ux/)
 - [Wat is een User Story?](https://agilescrumgroup.nl/wat-is-een-user-story/)
+- [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
 
 <img width="900" alt="Screenshot 2022-12-22 at 19 04 06" src="https://user-images.githubusercontent.com/106346778/209197921-237ebdd8-4096-449f-866e-745dc6cd277b.png">
 
