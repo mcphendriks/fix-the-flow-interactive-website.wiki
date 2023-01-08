@@ -17,6 +17,4 @@ Het doel van de user story is behaald omdat het filteren werkt als behoren in mi
 
 Wat beter kan is het icons labelen. Dit omdat het nog duidelijker wordt voor de gebruikers als ze door de website navigeren 
 
-User story: [Als buurtbewoner van Amsterdam Oost wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje om te ruilen](https://github.com/fdnd-agency/buurtcampus-oost/issues/3)
-
-Het overzicht is overzichtelijk en het hover effect trekt de gebruiker om meer informatie te zien over de plant. Wat in de toekomst beter is als de gebruiker filter op ‘’Makkelijk” dat er dan een ‘’subtiel’ label wordt weergegeven op de plant kaart. Daarnaast is het fijn voor de gebruiker om te zien welke niet meer beschikbaar zijn, dit ook om de webpagina met plantjes op de vullen. Er wordt een ‘’blur effect’’ laag over de niet beschikbare plant/kaart weergegeven.
+User story: Als buurtbewoner van Amsterdam Oost wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje om te ruilen. Het overzicht is overzichtelijk en het hover effect trekt de gebruiker om meer informatie te zien over de plant. Wat in de toekomst beter is als de gebruiker filter op ‘’Makkelijk” dat er dan een ‘’subtiel’ label wordt weergegeven op de plant kaart. Daarnaast is het fijn voor de gebruiker om te zien welke niet meer beschikbaar zijn, dit ook om de webpagina met plantjes op de vullen. Er wordt een ‘’blur effect’’ laag over de niet beschikbare plant/kaart weergegeven.
