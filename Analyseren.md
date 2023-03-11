@@ -3,6 +3,10 @@
 Tijdens de analysefase heb ik gebruikt van een noteboekje, hierin heb ik alle lesstof genoteerd. Vervolgens heb ik in het een Trello bord aangemaakt, zodat ik meer grip krijg op mijn werk en taken. Bijvoorbeeld: onder het kopje "code/review" heb ik alle stappen opgeschreven, zodat ik deze elke vrijdag kan doorlopen tijdens de code/interface design review bij medeklasgenoten.
 
 
+### User story: 
+Als buurtbewoner wil ik kunnen filteren op de moeilijkheidsgraad van de verzorging van stekjes.
+
+
 ### Materiaal: 
 - [How User Scenarios  Help to Improve Your UX](http://blog.usabilla.com/how-user-scenarios-help-to-improve-your-ux/)
 - [Wat is een User Story?](https://agilescrumgroup.nl/wat-is-een-user-story/)
