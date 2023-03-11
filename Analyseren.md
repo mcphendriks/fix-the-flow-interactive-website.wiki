@@ -12,7 +12,8 @@ Als buurtbewoner wil ik kunnen filteren op de moeilijkheidsgraad van de verzorgi
 - [Wat is een User Story?](https://agilescrumgroup.nl/wat-is-een-user-story/)
 - [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
 
-<img width="900" alt="Screenshot 2022-12-22 at 19 04 06" src="https://user-images.githubusercontent.com/106346778/209197921-237ebdd8-4096-449f-866e-745dc6cd277b.png">
+<img width="1000" alt="Screenshot 2023-03-11 at 09 03 27" src="https://user-images.githubusercontent.com/106346778/224472818-8b870d5d-e8f2-464e-b082-351d304cf5f8.png">
+
 
 
 <img width="500" alt="Screenshot 2022-12-22 at 19 04 06" src="https://user-images.githubusercontent.com/106346778/209198301-bed86c18-0738-44c9-837d-96918154cc02.jpg">
