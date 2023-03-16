@@ -134,3 +134,12 @@ hardCheckbox.addEventListener("change", () => {
       }}) 
     }) 
 ```
+
+
+
+### Materiaal
+
+- Tutorial  [if you only know one thing about JavaScript, this is what I would recommend](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
+- [MDN QuerySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+- [MDN ClassList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList) 
+- [MDN addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
